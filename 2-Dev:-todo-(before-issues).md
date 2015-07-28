@@ -54,5 +54,5 @@
 ## 3 Excel IO:
 - [ ] add a button to run models 
 - [ ] make Win32 exe file
-
+- [ ] alternative file output without Excel 
 
