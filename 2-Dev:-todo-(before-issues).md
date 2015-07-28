@@ -13,7 +13,7 @@
 - [ ] write more docstrings
 - [ ] rename config.py
 - [ ] rearrange code to have fewer modules
-- [+] depreciate sympy
+- [x] depreciate sympy
 
 -----------------------
 ## 3 Update model behaviour:
