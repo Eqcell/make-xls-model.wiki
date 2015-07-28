@@ -1,0 +1,6 @@
+- annual only
+- byRow only 
+- no var descriptions in file (pivot column needed)
+- one model sheet per file
+- one occurrence of variable in model sheet (variable appearing only once)
+- no formatting/highlighting in Excel file
