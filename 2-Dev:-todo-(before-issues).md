@@ -55,9 +55,4 @@
 - [ ] add a button to run models 
 - [ ] make Win32 exe file
 
------------------------
 
-# DONE:
-## Merge df:
-- [+] merge df1, df2 in a right way
------------------------
