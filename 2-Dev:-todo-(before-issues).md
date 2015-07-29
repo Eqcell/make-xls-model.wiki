@@ -2,17 +2,22 @@
 -----------------------
 ## 1 Tests:
 
-- [ ] discover and run tests in one command
-- [ ] use pytest for extended testing
-- [ ] show test coverage (doctest and pytest)
-- [ ] write essential tests (20-40% coverage?)
+- [x] discover and run tests in one command  
+done: added test.bat  
+help: hangs with doctest (see https://github.com/epogrebnyak/make-xls-model/issues/12)
+- [x] use pytest for extended testing
+- [x] show test coverage (doctest and pytest)
+done: coverage.py, but shows high (80-100%) coverage
+- [ ] more tests from data_source.py
+- [ ] to use in new functions 
 
 -----------------------
 ## 2 Module structure:
 
 - [ ] write more docstrings
-- [ ] rename config.py
 - [ ] rearrange code to have fewer modules
+- [x] rename config.py  
+done: now globals.py
 - [x] depreciate sympy
 
 -----------------------
@@ -56,3 +61,6 @@
 - [ ] make Win32 exe file
 - [ ] alternative file output without Excel 
 
+## 4 VE/requirements:
+- [ ] virtual env
+- [ ] reuirements.txt
