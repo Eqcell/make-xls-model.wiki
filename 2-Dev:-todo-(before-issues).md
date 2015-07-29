@@ -1,4 +1,4 @@
-# PRIORITY
+# DOING
 -----------------------
 ## 1 Tests:
 
@@ -10,6 +10,16 @@ help: hangs with doctest (see https://github.com/epogrebnyak/make-xls-model/issu
 done: coverage.py, but shows high (80-100%) coverage
 - [ ] more tests from data_source.py
 - [ ] to use in new functions 
+
+-----------------------
+## 4 Excel 'model' sheet
+- [ ] delete everything on 'model' sheet before writing to it 
+- [ ] OR delete and create sheet 'model'
+
+Issue filled: https://github.com/epogrebnyak/make-xls-model/issues/13
+
+
+# TODO:
 
 -----------------------
 ## 2 Module structure:
@@ -26,11 +36,6 @@ done: now globals.py
 - [ ] write results to model sheet
 - [ ] define calculable cells on model
 - [ ] add is_forecast row
-
------------------------
-## 4 Excel 'model' sheet
-- [ ] delete everything on 'model' sheet before writing to it 
-- [ ] OR delete and create sheet 'model'
 
 -----------------------
 ## 5 Eq preparser:
